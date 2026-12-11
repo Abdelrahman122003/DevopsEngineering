@@ -1,3 +1,15 @@
+## Docker File, Docker Image, Container
+
+- Docker File: A Dockerfile is a text file that contains all the commands, in order, needed to build a given image.
+  - The Dockerfile is used by the Docker build command to create a Docker image.
+
+- Docker Images:
+  - Images are read-only and immutable
+  - A Docker image is a lightweight, standalone, executable package that includes everything needed to run a piece of software, including the code, a runtime, libraries, environment variables, and config files
+- Docker Containers:
+  - A Docker Container is a runtime instance of a Docker Image. In other words a container is the running version of an image
+  - It is completely isolated from the host and other containers, has its own filesystem, and can be started, stopped, and deleted independently.
+
 ## How to create my own image
 
 1.  Choose a Base Image: Select a base image from Docker Hub or other repositories. Common choices include ubuntu, alpine, node, python, etc.
